@@ -1,0 +1,116 @@
+html,
+body {
+    font-size: 16px;
+    color: #333;
+}
+
+.inner {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+header h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0 0 50px;
+    letter-spacing: -0.01em;
+}
+
+header p {
+    font-size: 1.5rem;
+    letter-spacing: -0.01em;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 200px;
+}
+
+header p mark {
+    background: #30afff;
+    color: #fff;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+header nav {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    line-height: 50px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px 0;
+}
+
+header nav ul {
+    display: flex;
+    width: 1000px;
+    gap: 70px;
+    justify-content: center;
+    align-items: center;
+}
+
+header nav ul li {
+    position: relative;
+    text-align: center;
+}
+
+header nav ul li a {
+    display: block;
+    letter-spacing: -0.01em;
+    font-size: 1.1rem;
+}
+
+header nav ul li:is(.active, :hover) a {
+    color: #30afff;
+    font-weight: bold;
+    transition: all 0.28s;
+}
+
+main section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+main section h3 {
+    display: none;
+}
+
+main section#profile .profile-img {
+    width: 300px;
+    margin: 0 auto;
+}
+
+main section#profile .profile-img img {
+    width: 100%;
+    height: auto;
+}
+
+main section#profile .profile-info > div {
+    display: flex;
+    gap: 30px;
+}
+
+main section#profile .profile-info > div :is(b, span) {
+    font-size: 1.1rem;
+    letter-spacing: -0.01em;
+    line-height: 1.5;
+}
+
+footer {
+}
